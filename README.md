@@ -1,0 +1,2 @@
+# SITMANIA-Unity-WiiRemote-Shooter
+文化祭で制作したWiiリモコンを使用したシューティングゲームアトラクション
